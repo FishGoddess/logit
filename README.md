@@ -1,3 +1,5 @@
+
+
 # 📝 logit
 
 [![Go Doc](_icons/godoc.svg)](https://pkg.go.dev/github.com/FishGoddess/logit)
@@ -101,7 +103,7 @@ func main() {
 }
 ```
 
-_更多使用案例请查看 [_examples](./_examples) 目录。_
+_以上示例代码来自 [_examples/basic.go](./_examples/basic.go)。更多使用案例请查看 [_examples](./_examples) 目录。_
 
 ### 🔥 性能测试
 
